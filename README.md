@@ -11,52 +11,40 @@ A portable [Agent Skill](https://agentskills.io/) for creating polished, origina
 
 The skill provides instructions. The image-generation and editing tools available depend on the AI product and model you use; it does not claim that generated work was made without AI.
 
-## AI tool support
+## Supported AI agents
 
-The same `SKILL.md` file uses the open Agent Skills format. These tools document support for this format, though setup and available image tools differ by product:
+The skill uses the open Agent Skills format. Documented compatible coding agents include:
 
-- **Codex** and **Claude Code**
-- **Gemini CLI** and **Google Antigravity**
-- **GitHub Copilot** (Copilot CLI, cloud agent, code review, and supported IDE surfaces)
-- **Cursor** (editor and CLI)
-- **OpenCode**
-- **Muse Code**
-- **ChatGPT Skills**, where the feature is enabled for the account or workspace
+- Codex and Claude Code
+- Gemini CLI and Google Antigravity
+- GitHub Copilot
+- Cursor
+- OpenCode
+- Muse Code
 
-This does not mean every product can install directly from this repository URL or that every consumer chat app can load skills automatically. Use the native installation route below when available; otherwise follow the manual setup steps.
+Compatibility means the agent can read the skill format. Installation options and image tools still vary by product. It does not mean every chat app can install a skill from a GitHub URL.
 
-## Install
+## Install with one command
 
-### GitHub CLI: Codex, Claude Code, Copilot, and other supported agents
-
-With GitHub CLI 2.90.0 or later, preview the skill and install it interactively:
+The [Vercel Skills CLI](https://skills.sh/) can install a skill from this GitHub repository for the coding agents it supports. Run:
 
 ```sh
-gh skill preview f0undr/f0undr-unslop-images f0undr-unslop-images
-gh skill install f0undr/f0undr-unslop-images
+npx skills add f0undr/f0undr-unslop-images --skill f0undr-unslop-images -g
 ```
 
-During installation, choose the target agent and scope. GitHub CLI's `gh skill` feature is currently in public preview; see `gh skill --help` for supported targets and current options.
+Choose the agent or agents offered by the installer. It installs the skill into the selected agent's user-level skill directory.
 
-### Gemini CLI
+Gemini CLI also has its own installer:
 
 ```sh
 gemini skills install https://github.com/f0undr/f0undr-unslop-images.git --path skills/f0undr-unslop-images
 ```
 
-### Cursor, OpenCode, Antigravity, Muse Code, or another Agent Skills-compatible tool
+## ChatGPT and consumer AI apps
 
-If your tool does not offer a direct installer for this repository:
+ChatGPT Skills availability depends on the account and workspace. Where available, use **Skills → Add → Upload from your computer** and select a skill ZIP. The public GitHub URL alone does not install it. The [ChatGPT Skills guide](https://help.openai.com/en/articles/20001066-skills-in-chatgpt) has current details.
 
-1. Download or clone this repository.
-2. Copy the `skills/f0undr-unslop-images` folder into a skill directory the tool scans. Common project locations include `.agents/skills/f0undr-unslop-images/`; personal skill paths vary by tool.
-3. Start a new session or reload skills using the tool's documented command.
-
-For exact paths and any product-specific restrictions, check the tool's current skill documentation. For Muse's consumer chat app, if there is no native skill importer, paste the `SKILL.md` text into its instructions and ask it to use those instructions; that is manual use, not automatic installation.
-
-### ChatGPT Skills
-
-Where Skills are available, open **Skills → Add → Upload from your computer** and upload a ZIP containing the `f0undr-unslop-images` folder and its `SKILL.md`. The public GitHub URL does not install it automatically. See [OpenAI's ChatGPT Skills guide](https://help.openai.com/en/articles/20001066-skills-in-chatgpt).
+Other consumer chat apps may not expose an Agent Skills installer. Use their supported skill or instruction import feature if available. A public GitHub repo cannot make an app install the skill automatically when that app has no importer.
 
 ## Use
 
