@@ -1,7 +1,9 @@
 ---
 name: f0undr-unslop-images
 description: Create polished, original images and GIFs with clear art direction. Use when the user requests a visual asset, image concept, or help improving an image that feels generic or AI-made.
-version: 3
+license: MIT
+metadata:
+  version: "3"
 ---
 
 # f0undr-unslop-images v3
