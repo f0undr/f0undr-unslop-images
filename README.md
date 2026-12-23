@@ -24,6 +24,14 @@ The skill uses the open Agent Skills format. Documented compatible coding agents
 
 Compatibility means the agent can read the skill format. Installation options and image tools still vary by product. It does not mean every chat app can install a skill from a GitHub URL.
 
+## Install by asking your AI
+
+If your AI agent can access GitHub and run an installer, send it this request:
+
+> Install the f0undr-unslop-images skill from https://github.com/f0undr/f0undr-unslop-images for this agent at user scope. Use the native skill installer or the Vercel Skills CLI, then verify the skill is installed and tell me how to invoke it. If this agent cannot install skills from a GitHub URL, explain the limitation instead of claiming it is installed.
+
+The agent needs GitHub access and permission to run the selected installer. This URL request cannot add a skill to a product that has no skill installer or import feature.
+
 ## Install with one command
 
 The [Vercel Skills CLI](https://skills.sh/) can install a skill from this GitHub repository for the coding agents it supports. Run:
