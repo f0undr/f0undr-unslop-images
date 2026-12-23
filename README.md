@@ -23,13 +23,15 @@ This uses the open Agent Skills format. Installers and capabilities differ by pr
 
 Antigravity and Muse Code can use the skill when their current version supports Agent Skills. Use their built-in importer or the Vercel CLI if the agent is offered. The list of agents can change as tools add support.
 
+**Gemini CLI and Gemini chat are different:** the command below installs the skill for Gemini CLI. It does not install or automatically load the skill in regular Gemini chat. Gemini chat may not be able to read an Agent Skill from a GitHub URL; use a supported import feature or include the skill instructions in your prompt.
+
 ## Install by giving your AI the GitHub URL
 
 If your coding agent can access GitHub and run commands, send it this request:
 
 > Install https://github.com/f0undr/f0undr-unslop-images as the f0undr-unslop-images skill for this agent at user scope. Use the agent's native skill installer or the Vercel Skills CLI. Confirm the install by locating the installed SKILL.md, then tell me the exact phrase or command to invoke it. If this agent cannot install from a GitHub URL, say what it supports instead of claiming success.
 
-The agent may need permission to run the installer. This URL prompt cannot add a skill to a product that has no importer or installer.
+The agent may need permission to run the installer. This URL request cannot add a skill to a product that has no importer or installer.
 
 ## Install from a terminal
 
@@ -53,11 +55,11 @@ Try one of these prompts:
 
 **Image**
 
-> Create a 16:9 thumbnail for a small-batch coffee roaster. Use a close editorial product photo, soft window light, natural shadows, deep brown and cream colors, and leave clear space on the left for the exact headline “GOOD COFFEE, SLOW MORNING”. Keep the headline readable at phone size.
+> Make a YouTube thumbnail for my cooking channel. Warm editorial photography, 1280×720, headline “One Pan Dinner”. Keep the text inside the safe area.
 
 **GIF**
 
-> Make a short looping GIF concept for a weather app: a small cloud moves across a calm blue sky and releases three raindrops. Keep the motion smooth, the loop seamless, and the shapes simple enough to read at 320 pixels wide.
+> Make a short looping GIF concept for a weather app: a small cloud moves across a calm blue sky and releases three raindrops. Keep the motion smooth and the loop seamless.
 
 **Refinement**
 
@@ -65,7 +67,7 @@ Try one of these prompts:
 
 ## ChatGPT and other consumer AI apps
 
-Where ChatGPT Skills are available, follow the current [ChatGPT Skills guide](https://help.openai.com/en/articles/20001066-skills-in-chatgpt) to import a skill. Availability depends on the account and workspace. Other consumer apps may have their own import method. The public GitHub URL does not install the skill into an app that has no importer.
+Where ChatGPT Skills are available, follow the current [ChatGPT Skills guide](https://help.openai.com/en/articles/20001066-skills-in-chatgpt) to import a skill. Availability depends on the account and workspace. Other consumer apps may have their own import method. A public GitHub URL does not install the skill into an app that has no importer.
 
 ## Files
 
