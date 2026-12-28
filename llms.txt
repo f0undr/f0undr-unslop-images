@@ -8,6 +8,8 @@ This repository is an [Agent Skills](https://agentskills.io/) package. The skill
 
 - [llms-full.txt](https://raw.githubusercontent.com/f0undr/f0undr-unslop-images/main/llms-full.txt): The complete skill instructions in one plain-text file. Paste this link into a chat AI (ChatGPT, Gemini, Claude, Copilot) and ask it to follow the workflow.
 - [SKILL.md](https://github.com/f0undr/f0undr-unslop-images/blob/main/skills/f0undr-unslop-images/SKILL.md): The native skill file for coding agents (Claude Code, Codex, Cursor, Gemini CLI, Copilot, and others).
+- [index.html](index.html): Landing page (served at the GitHub Pages site link) with a preview image and a copy-paste prompt for chat AIs.
+- [preview.jpg](preview.jpg): Example output — warm editorial food photography, clear focal point, no text to mis-render.
 - [README.md](https://github.com/f0undr/f0undr-unslop-images/blob/main/README.md): Install routes and usage examples for every supported agent.
 
 ## How any AI can use this from a link

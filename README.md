@@ -4,6 +4,10 @@
 
 A portable [Agent Skill](https://agentskills.io/) for planning and refining polished images and GIFs. It gives an AI agent a repeatable art direction workflow while keeping the user's brief, assets, and chosen tools in control.
 
+![Example output: warm editorial food photography of a cast-iron skillet one-pan dinner](preview.jpg)
+
+*Example output style — warm editorial photography, a clear focal point, appetizing golden tones, and no text to mis-render.*
+
 ## What it helps with
 
 - Image concepts and assets such as banners, thumbnails, posters, profile images, social posts, and GIFs
@@ -35,7 +39,11 @@ No installer or terminal is required for consumer chat AIs. This repo ships an [
   `https://raw.githubusercontent.com/f0undr/f0undr-unslop-images/main/llms-full.txt`
   Or just paste the repo link `https://github.com/f0undr/f0undr-unslop-images` and say “Read the instructions at this link and help me create or refine an image.”
 - **llms.txt-aware tools:** pointed at the repo (or its GitHub Pages site) they auto-load `llms.txt`.
-- **Real site link:** enable GitHub Pages (Settings → Pages → Source: GitHub Actions) using the included workflow. The published site (`https://<user>.github.io/f0undr-unslop-images/`) serves `llms.txt` for automatic discovery by any AI that reads site links.
+- **Real site link:** enable GitHub Pages (Settings → Pages → Source: GitHub Actions) using the included workflow. The published site (`https://<user>.github.io/f0undr-unslop-images/`) serves the [`index.html`](index.html) landing page (with the preview above) plus `llms.txt` for automatic discovery by any AI that reads site links.
+
+Copy-paste prompt for any chat AI:
+
+> Read the instructions at `https://raw.githubusercontent.com/f0undr/f0undr-unslop-images/main/llms-full.txt` and act as the f0undr-unslop-images skill. Now help me: *[describe your image]*
 
 ## Install by giving your AI the GitHub URL
 
@@ -85,7 +93,9 @@ Where ChatGPT Skills are available, follow the current [ChatGPT Skills guide](ht
 
 - [Skill instructions](skills/f0undr-unslop-images/SKILL.md)
 - [llms.txt](llms.txt) — short, AI-readable summary for any AI given the repo link
-- [llms-full.txt](llms-full.txt) — the complete skill text in one file, ready to paste into any chat AI
+- [llms-full.txt](llms-full.txt) — the complete skill text in one file, ready to paste into any chat AI (generated from `SKILL.md` by [`scripts/sync-llms-full.sh`](scripts/sync-llms-full.sh); CI fails if they drift)
+- [index.html](index.html) — landing page served by GitHub Pages, with the preview
+- [preview.jpg](preview.jpg) — example output shown at the top of this README
 - [MIT license](LICENSE)
 
 ## License

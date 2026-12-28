@@ -1,0 +1,29 @@
+name: Check llms-full.txt is in sync
+
+# Fails if llms-full.txt has drifted from the canonical skill file
+# (skills/f0undr-unslop-images/SKILL.md). Run `bash scripts/sync-llms-full.sh`
+# and commit the result if this fails.
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Regenerate llms-full.txt
+        run: bash scripts/sync-llms-full.sh
+      - name: Verify no drift
+        run: |
+          if ! git diff --exit-code -- llms-full.txt; then
+            echo "::error::llms-full.txt is out of sync with SKILL.md. Run scripts/sync-llms-full.sh and commit the result."
+            exit 1
+          fi
+          echo "llms-full.txt is in sync ✅"

@@ -1,6 +1,6 @@
 # f0undr-unslop-images — full skill instructions
 
-This is the complete, self-contained text of the f0undr-unslop-images skill. Any AI can follow it by reading this file. It is a portable [Agent Skill](https://agentskills.io/) for planning and refining polished images and GIFs. It gives an AI agent a repeatable art-direction workflow while keeping the user's brief, assets, and chosen tools in control.
+This is the complete, self-contained text of the f0undr-unslop-images skill. It is a portable [Agent Skill](https://agentskills.io/) for planning and refining polished images and GIFs. It gives an AI agent a repeatable art-direction workflow while keeping the user's brief, assets, and chosen tools in control.
 
 The skill provides instructions. The image generation and editing tools available depend on the AI product and model; the skill does not claim that generated work was made without AI.
 
@@ -13,6 +13,11 @@ Create polished, original images and GIFs with clear art direction. Use when the
 "Unslop" means avoiding generic, overdecorated, or visibly broken results; it does not mean forcing every image into one house style.
 
 ---
+
+
+# f0undr-unslop-images v3
+
+Create the visual the user asked for with a deliberate concept, clean execution, and minimal friction. “Unslop” means avoiding generic, overdecorated, or visibly broken results; it does not mean forcing every image into one house style.
 
 ## 1. Understand the request
 
