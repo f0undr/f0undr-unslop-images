@@ -25,6 +25,16 @@ Antigravity and Muse Code can use the skill when their current version supports 
 
 **Gemini CLI and Gemini chat are different:** the command below installs the skill for Gemini CLI. It does not install or automatically load the skill in regular Gemini chat. Gemini chat may not be able to read an Agent Skill from a GitHub URL; use a supported import feature or include the skill instructions in your prompt.
 
+## Use with any AI — just a link (llms.txt)
+
+No installer or terminal is required for consumer chat AIs. This repo ships an [`llms.txt`](llms.txt) (the open standard for making a site readable by AI) plus a self-contained [`llms-full.txt`](llms-full.txt) with the entire skill text.
+
+- **Chat AIs (ChatGPT, Gemini chat, Claude, Copilot chat, and others):** paste this link into the chat and ask it to follow the instructions:
+  `https://raw.githubusercontent.com/f0undr/f0undr-unslop-images/main/llms-full.txt`
+  Or just paste the repo link `https://github.com/f0undr/f0undr-unslop-images` and say “Read the instructions at this link and help me create or refine an image.”
+- **llms.txt-aware tools:** pointed at the repo (or its GitHub Pages site) they auto-load `llms.txt`.
+- **Real site link:** enable GitHub Pages (Settings → Pages → Source: GitHub Actions) using the included workflow. The published site (`https://<user>.github.io/f0undr-unslop-images/`) serves `llms.txt` for automatic discovery by any AI that reads site links.
+
 ## Install by giving your AI the GitHub URL
 
 If your coding agent can access GitHub and run commands, send it this request:
@@ -72,6 +82,8 @@ Where ChatGPT Skills are available, follow the current [ChatGPT Skills guide](ht
 ## Files
 
 - [Skill instructions](skills/f0undr-unslop-images/SKILL.md)
+- [llms.txt](llms.txt) — short, AI-readable summary for any AI given the repo link
+- [llms-full.txt](llms-full.txt) — the complete skill text in one file, ready to paste into any chat AI
 - [MIT license](LICENSE)
 
 ## License
