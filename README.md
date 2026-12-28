@@ -8,6 +8,26 @@ A portable [Agent Skill](https://agentskills.io/) for planning and refining poli
 
 *Example output style — warm editorial photography, a clear focal point, appetizing golden tones, and no text to mis-render.*
 
+### Preview gallery
+
+**Thumbnail with legible text**
+
+![YouTube thumbnail example: bold "ONE PAN DINNER" text beside a cast-iron skillet dinner](preview-thumbnail.jpg)
+
+*High-contrast thumbnail layout — huge bold headline, correctly spelled and readable at small size, appetizing food on the right.*
+
+**Product / poster shot**
+
+![Product poster example: matte black wireless earbuds case on a warm beige studio background](preview-poster.jpg)
+
+*Clean studio product photography — one hero object, soft shadow, generous negative space, no stray text or logos.*
+
+**Looping GIF**
+
+![Looping GIF example: a small cloud drifts across a blue sky and releases raindrops](preview-rain.gif)
+
+*A seamless loop in the exact pattern from the GIF example prompt below — the cloud drifts across, releases three raindrops, and settles back to the start.*
+
 ## What it helps with
 
 - Image concepts and assets such as banners, thumbnails, posters, profile images, social posts, and GIFs
@@ -96,6 +116,9 @@ Where ChatGPT Skills are available, follow the current [ChatGPT Skills guide](ht
 - [llms-full.txt](llms-full.txt) — the complete skill text in one file, ready to paste into any chat AI (generated from `SKILL.md` by [`scripts/sync-llms-full.sh`](scripts/sync-llms-full.sh); CI fails if they drift)
 - [index.html](index.html) — landing page served by GitHub Pages, with the preview
 - [preview.jpg](preview.jpg) — example output shown at the top of this README
+- [preview-thumbnail.jpg](preview-thumbnail.jpg) — thumbnail example with bold, legible headline text
+- [preview-poster.jpg](preview-poster.jpg) — product / poster studio shot example
+- [preview-rain.gif](preview-rain.gif) — seamless looping GIF example (cloud drifting across a blue sky, releasing raindrops)
 - [MIT license](LICENSE)
 
 ## License
