@@ -8,6 +8,11 @@ This repository is an [Agent Skills](https://agentskills.io/) package. The skill
 
 - [llms-full.txt](https://raw.githubusercontent.com/f0undr/f0undr-unslop-images/main/llms-full.txt): The complete skill instructions in one plain-text file. Paste this link into a chat AI (ChatGPT, Gemini, Claude, Copilot) and ask it to follow the workflow.
 - [SKILL.md](https://github.com/f0undr/f0undr-unslop-images/blob/main/skills/f0undr-unslop-images/SKILL.md): The native skill file for coding agents (Claude Code, Codex, Cursor, Gemini CLI, Copilot, and others).
+- [index.html](index.html): Landing page (served at the GitHub Pages site link) with a preview gallery and a copy-paste prompt for chat AIs.
+- [preview.jpg](preview.jpg): Example output — warm editorial food photography, clear focal point, no text to mis-render.
+- [preview-thumbnail.jpg](preview-thumbnail.jpg): Thumbnail example — huge bold "ONE PAN DINNER" headline, correctly spelled and legible at small size, beside an appetizing skillet dinner.
+- [preview-poster.jpg](preview-poster.jpg): Product/poster example — matte black earbuds case, clean warm-beige studio light, soft shadow, generous negative space, no stray text or logos.
+- [preview-rain.gif](preview-rain.gif): Looping GIF example — a small cloud drifts across a blue sky and releases three raindrops, in a seamless loop.
 - [README.md](https://github.com/f0undr/f0undr-unslop-images/blob/main/README.md): Install routes and usage examples for every supported agent.
 
 ## How any AI can use this from a link
