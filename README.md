@@ -1,5 +1,7 @@
 # f0undr-unslop-images
 
+> **Use with any AI — just a link, no install:** paste [`llms-full.txt`](llms-full.txt) into ChatGPT, Gemini, Claude, or Copilot and ask it to follow the instructions.
+
 A portable [Agent Skill](https://agentskills.io/) for planning and refining polished images and GIFs. It gives an AI agent a repeatable art direction workflow while keeping the user's brief, assets, and chosen tools in control.
 
 ## What it helps with
