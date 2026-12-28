@@ -1,0 +1,18 @@
+# f0undr-unslop-images
+
+> A portable Agent Skill that teaches any AI to plan and refine polished, original images and GIFs with clear art direction. Give an AI this repo link (or the `llms-full.txt` link) and ask it to follow the instructions — no installer or CLI required.
+
+This repository is an [Agent Skills](https://agentskills.io/) package. The skill gives an AI a repeatable image art-direction workflow: understand the brief, choose a generation / editing / layout approach, plan only as needed, make the asset with correct dimensions and legible text, review the output, and deliver. It works with whatever image tools the AI product already has.
+
+## Core instructions
+
+- [llms-full.txt](https://raw.githubusercontent.com/f0undr/f0undr-unslop-images/main/llms-full.txt): The complete skill instructions in one plain-text file. Paste this link into a chat AI (ChatGPT, Gemini, Claude, Copilot) and ask it to follow the workflow.
+- [SKILL.md](https://github.com/f0undr/f0undr-unslop-images/blob/main/skills/f0undr-unslop-images/SKILL.md): The native skill file for coding agents (Claude Code, Codex, Cursor, Gemini CLI, Copilot, and others).
+- [README.md](https://github.com/f0undr/f0undr-unslop-images/blob/main/README.md): Install routes and usage examples for every supported agent.
+
+## How any AI can use this from a link
+
+1. Copy the repo link `https://github.com/f0undr/f0undr-unslop-images` or the `llms-full.txt` raw link above.
+2. Paste it into any AI chat or agent and say: "Read the instructions at this link and help me create or refine an image following them."
+3. If the AI supports `llms.txt` auto-discovery (or you enable GitHub Pages on this repo), just the site link is enough — the AI loads `llms.txt` on its own.
+4. For coding agents, install the skill with `npx skills add f0undr/f0undr-unslop-images --skill f0undr-unslop-images -g` (see README for details).
